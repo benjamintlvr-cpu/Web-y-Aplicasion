@@ -1,7 +1,7 @@
 const STORAGE_KEY_STUDENTS = "enfercomp_estudiantes_contestados_v1";
 const STORAGE_KEY_CURRENT = "enfercomp_estudiante_actual_v1";
 
-const imgCorrectFeedback = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 150'><rect width='400' height='150' fill='%23dcfce7'/><circle cx='200' cy='55' r='24' fill='%2315803d'/><path d='M189 55l7 7 14-14' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linecap='round'/><text x='200' y='110' fill='%2314532d' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle'>¡CORRECTO! (+10 pts)</text></svg>";
+const imgCorrectFeedback = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 150'><rect width='400' height='150' fill='%23dcfce7'/><circle cx='200' cy='55' r='24' fill='%2315803d'/><path d='M189 55l7 7 14-14' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linecap='round'/><text x='200' y='110' fill='%2314532d' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle'>¡CORRECTO! (+5 pts)</text></svg>";
 const imgIncorrectFeedback = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 150'><rect width='400' height='150' fill='%23fee2e2'/><circle cx='200' cy='55' r='24' fill='%23b91c1c'/><path d='M189 44l22 22m0-22l-22 22' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linecap='round'/><text x='200' y='110' fill='%237f1d1d' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle'>¡INCORRECTO! (0 pts)</text></svg>";
 
 const questions = [
@@ -14,7 +14,7 @@ const questions = [
             "Aislarlo completamente de sus familiares y amigos"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): Escuchar sin juzgar fomenta la confianza y permite explorar el hábito real."
+        explanation: "Correcto (+5 pts): Escuchar sin juzgar fomenta la confianza y permite explorar el hábito real."
     },
     {
         question: "2. Ante un paciente con ansiedad severa por pérdida de conexión a internet (Nomofobia), ¿qué se valora primero en consulta?",
@@ -25,7 +25,7 @@ const questions = [
             "Darle de alta médica de inmediato sin seguimiento"
         ],
         answer: 1,
-        explanation: "Correcto (+10 pts): Valorar signos vitales y síntomas permite descartar crisis agudas de ansiedad."
+        explanation: "Correcto (+5 pts): Valorar signos vitales y síntomas permite descartar crisis agudas de ansiedad."
     },
     {
         question: "3. ¿Cómo se le denomina al hábito nocturno de desvelarse usando dispositivos móviles que afecta el descanso?",
@@ -36,7 +36,7 @@ const questions = [
             "Síndrome de fatiga diurna"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): El vamping altera el ciclo circadiano y reduce la calidad del sueño."
+        explanation: "Correcto (+5 pts): El vamping altera el ciclo circadiano y reduce la calidad del sueño."
     },
     {
         question: "4. En casos de trastornos del sueño o malestar emocional severo asociados a redes, ¿qué rol cumple el entorno familiar?",
@@ -47,7 +47,7 @@ const questions = [
             "Prohibir toda comunicación con el equipo de salud"
         ],
         answer: 1,
-        explanation: "Correcto (+10 pts): El acompañamiento familiar empático y constante fortalece la recuperación."
+        explanation: "Correcto (+5 pts): El acompañamiento familiar empático y constante fortalece la recuperación."
     },
     {
         question: "5. ¿Qué actividad se recomienda promover para contrarrestar el sedentarismo digital y el aislamiento?",
@@ -58,7 +58,7 @@ const questions = [
             "Reposo absoluto en cama durante todo el día"
         ],
         answer: 1,
-        explanation: "Correcto (+10 pts): La actividad física al aire libre mejora la salud física y la interacción social."
+        explanation: "Correcto (+5 pts): La actividad física al aire libre mejora la salud física y la interacción social."
     },
     {
         question: "6. ¿Cuál es un signo físico frecuente ante crisis de ansiedad generadas por la desconexión digital?",
@@ -69,7 +69,7 @@ const questions = [
             "Relajación muscular profunda inmediata"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): La respuesta autonómica de ansiedad puede manifestarse con taquicardia y sudoración."
+        explanation: "Correcto (+5 pts): La respuesta autonómica de ansiedad puede manifestarse con taquicardia y sudoración."
     },
     {
         question: "7. ¿Qué actitud clínica y ética debe mantener el personal de salud durante la orientación?",
@@ -80,7 +80,7 @@ const questions = [
             "Juzgar al paciente por pasar demasiado tiempo en línea"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): El respeto, la empatía y la confidencialidad son base del cuidado humanizado."
+        explanation: "Correcto (+5 pts): El respeto, la empatía y la confidencialidad son base del cuidado humanizado."
     },
     {
         question: "8. ¿Cuándo es indispensable realizar una referencia a psicología o psiquiatría?",
@@ -91,7 +91,7 @@ const questions = [
             "Únicamente si el paciente no tiene acceso a internet"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): La referencia oportuna a salud mental garantiza valoración especializada segura."
+        explanation: "Correcto (+5 pts): La referencia oportuna a salud mental garantiza valoración especializada segura."
     },
     {
         question: "9. ¿Qué medida preventiva de higiene del sueño se recomienda respecto al uso de pantallas?",
@@ -102,7 +102,7 @@ const questions = [
             "Revisar notificaciones y mensajes cada vez que se despierte de noche"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): Desconectar pantallas antes de dormir facilita conciliar un sueño reparador."
+        explanation: "Correcto (+5 pts): Desconectar pantallas antes de dormir facilita conciliar un sueño reparador."
     },
     {
         question: "10. ¿Por qué es importante el apego al tratamiento indicado cuando existe un trastorno asociado?",
@@ -113,7 +113,7 @@ const questions = [
             "Porque permite usar redes sociales sin límite de tiempo"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): Seguir la indicación médica y el plan de cuidados favorece la estabilidad clínica."
+        explanation: "Correcto (+5 pts): Seguir la indicación médica y el plan de cuidados favorece la estabilidad clínica."
     },
     {
         question: "11. ¿Cómo puede influir la comparación constante en redes sociales sobre la autoestima de jóvenes?",
@@ -124,7 +124,7 @@ const questions = [
             "Garantiza estabilidad emocional sin necesidad de apoyo"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): Compararse con ideales editados en redes puede afectar la autoestima y el bienestar."
+        explanation: "Correcto (+5 pts): Compararse con ideales editados en redes puede afectar la autoestima y el bienestar."
     },
     {
         question: "12. ¿Qué postura corporal se asocia comúnmente al uso prolongado del móvil sin pausas?",
@@ -135,7 +135,7 @@ const questions = [
             "Fortalecimiento lumbar sin necesidad de estiramientos"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): Inclinar la cabeza hacia la pantalla aumenta la tensión cervical y dorsal."
+        explanation: "Correcto (+5 pts): Inclinar la cabeza hacia la pantalla aumenta la tensión cervical y dorsal."
     },
     {
         question: "13. ¿Qué hábito ayuda a prevenir la fatiga visual digital durante el estudio o uso de pantallas?",
@@ -146,7 +146,7 @@ const questions = [
             "Leer letra muy pequeña con poca iluminación ambiental"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): Descansar la vista y parpadear reduce la resequedad y la fatiga ocular."
+        explanation: "Correcto (+5 pts): Descansar la vista y parpadear reduce la resequedad y la fatiga ocular."
     },
     {
         question: "14. Si un estudiante o paciente reporta irritabilidad y bajo rendimiento tras pasar madrugadas en redes, ¿qué se debe explorar?",
@@ -157,7 +157,7 @@ const questions = [
             "Suponer que es falta de interés sin indagar sus hábitos"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): Evaluar el sueño y el uso nocturno de pantallas ayuda a entender la irritabilidad."
+        explanation: "Correcto (+5 pts): Evaluar el sueño y el uso nocturno de pantallas ayuda a entender la irritabilidad."
     },
     {
         question: "15. ¿Qué riesgo psicosocial puede presentarse cuando las redes sociales sustituyen el contacto cara a cara?",
@@ -168,7 +168,7 @@ const questions = [
             "Inmunidad frente a conflictos interpersonales"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): La interacción virtual superficial no siempre reemplaza el vínculo cercano real."
+        explanation: "Correcto (+5 pts): La interacción virtual superficial no siempre reemplaza el vínculo cercano real."
     },
     {
         question: "16. ¿Cuál es una estrategia práctica de autocuidado digital para reducir distracciones?",
@@ -179,7 +179,7 @@ const questions = [
             "Revisar redes cada cinco minutos mientras se estudia o conversa"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): Silenciar alertas innecesarias y fijar franjas sin pantalla mejora la concentración."
+        explanation: "Correcto (+5 pts): Silenciar alertas innecesarias y fijar franjas sin pantalla mejora la concentración."
     },
     {
         question: "17. Ante información dudosa sobre salud o medicamentos viralizada en redes sociales, ¿qué corresponde hacer?",
@@ -190,7 +190,7 @@ const questions = [
             "Automedicarse siguiendo testimonios anónimos en internet"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): La popularidad en redes no equivale a evidencia médica ni seguridad clínica."
+        explanation: "Correcto (+5 pts): La popularidad en redes no equivale a evidencia médica ni seguridad clínica."
     },
     {
         question: "18. ¿Qué señal de alarma justifica buscar apoyo profesional prioritario en salud mental?",
@@ -201,7 +201,7 @@ const questions = [
             "Silenciar un grupo de chat por un par de horas"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): El malestar intenso o persistente y la desesperanza requieren atención oportuna."
+        explanation: "Correcto (+5 pts): El malestar intenso o persistente y la desesperanza requieren atención oportuna."
     },
     {
         question: "19. ¿Cómo contribuye la educación comunitaria y escolar sobre uso responsable de redes?",
@@ -212,7 +212,7 @@ const questions = [
             "Promueve el ocultamiento de síntomas para evitar consejos"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): La educación preventiva promueve hábitos digitales saludables desde edades tempranas."
+        explanation: "Correcto (+5 pts): La educación preventiva promueve hábitos digitales saludables desde edades tempranas."
     },
     {
         question: "20. En una intervención integral de enfermería sobre salud digital, ¿qué se busca lograr con el paciente?",
@@ -223,7 +223,7 @@ const questions = [
             "Minimizar los síntomas si el paciente rinde en otras áreas"
         ],
         answer: 0,
-        explanation: "Correcto (+10 pts): El objetivo es un uso consciente y equilibrado que proteja la salud integral."
+        explanation: "Correcto (+5 pts): El objetivo es un uso consciente y equilibrado que proteja la salud integral."
     }
 ];
 
@@ -287,9 +287,9 @@ const selfEvalQuestions = [
         tip: "Revisar pantallas al despertar o acostarse activa la mente y puede afectar el descanso.",
         options: [
             { label: "Nunca o casi nunca", points: 0 },
-            { label: "A veces", points: 1 },
-            { label: "Casi todos los días", points: 2 },
-            { label: "Siempre", points: 3 }
+            { label: "A veces", points: 0.3 },
+            { label: "Casi todos los días", points: 0.7 },
+            { label: "Siempre", points: 1 }
         ]
     },
     {
@@ -298,9 +298,9 @@ const selfEvalQuestions = [
         tip: "La inquietud marcada ante la desconexión se asocia con nomofobia y estrés digital.",
         options: [
             { label: "No", points: 0 },
-            { label: "Levemente", points: 1 },
-            { label: "Moderadamente", points: 2 },
-            { label: "Intensamente", points: 3 }
+            { label: "Levemente", points: 0.3 },
+            { label: "Moderadamente", points: 0.7 },
+            { label: "Intensamente", points: 1 }
         ]
     },
     {
@@ -309,9 +309,9 @@ const selfEvalQuestions = [
         tip: "El descanso nocturno, el estudio y el vínculo familiar sostienen tu salud integral.",
         options: [
             { label: "Nunca", points: 0 },
-            { label: "Ocasionalmente", points: 1 },
-            { label: "Frecuentemente", points: 2 },
-            { label: "Muy frecuentemente", points: 3 }
+            { label: "Ocasionalmente", points: 0.3 },
+            { label: "Frecuentemente", points: 0.7 },
+            { label: "Muy frecuentemente", points: 1 }
         ]
     },
     {
@@ -320,9 +320,9 @@ const selfEvalQuestions = [
         tip: "La atención fragmentada reduce la retención académica y la calidad de la escucha.",
         options: [
             { label: "Casi nunca", points: 0 },
-            { label: "A veces", points: 1 },
-            { label: "A menudo", points: 2 },
-            { label: "Constantemente", points: 3 }
+            { label: "A veces", points: 0.3 },
+            { label: "A menudo", points: 0.7 },
+            { label: "Constantemente", points: 1 }
         ]
     },
     {
@@ -331,9 +331,9 @@ const selfEvalQuestions = [
         tip: "Las redes suelen mostrar recortes idealizados que no reflejan la vida cotidiana completa.",
         options: [
             { label: "No me afecta", points: 0 },
-            { label: "Pocas veces", points: 1 },
-            { label: "Con frecuencia", points: 2 },
-            { label: "Casi siempre", points: 3 }
+            { label: "Pocas veces", points: 0.3 },
+            { label: "Con frecuencia", points: 0.7 },
+            { label: "Casi siempre", points: 1 }
         ]
     },
     {
@@ -342,9 +342,9 @@ const selfEvalQuestions = [
         tip: "Poner un límite de tiempo o alarma ayuda a evitar desplazamientos automáticos prolongados.",
         options: [
             { label: "Rara vez ocurre", points: 0 },
-            { label: "A veces", points: 1 },
-            { label: "Varias veces por semana", points: 2 },
-            { label: "Todos los días", points: 3 }
+            { label: "A veces", points: 0.3 },
+            { label: "Varias veces por semana", points: 0.7 },
+            { label: "Todos los días", points: 1 }
         ]
     },
     {
@@ -353,9 +353,9 @@ const selfEvalQuestions = [
         tip: "Levantar la pantalla a la altura de los ojos y descansar la vista previene molestias físicas.",
         options: [
             { label: "Casi nunca", points: 0 },
-            { label: "A veces", points: 1 },
-            { label: "Frecuentemente", points: 2 },
-            { label: "Casi todos los días", points: 3 }
+            { label: "A veces", points: 0.3 },
+            { label: "Frecuentemente", points: 0.7 },
+            { label: "Casi todos los días", points: 1 }
         ]
     },
     {
@@ -364,18 +364,40 @@ const selfEvalQuestions = [
         tip: "Identificar irritabilidad ante límites digitales permite ajustar rutinas con mayor calma.",
         options: [
             { label: "Nunca", points: 0 },
-            { label: "Rara vez", points: 1 },
-            { label: "A menudo", points: 2 },
-            { label: "Muy seguido", points: 3 }
+            { label: "Rara vez", points: 0.3 },
+            { label: "A menudo", points: 0.7 },
+            { label: "Muy seguido", points: 1 }
+        ]
+    },
+    {
+        question: "9. ¿Llevas el teléfono al baño o a la mesa durante las comidas de forma habitual?",
+        image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80",
+        tip: "Dejar el móvil fuera de la mesa favorece la convivencia y la atención plena al alimentarte.",
+        options: [
+            { label: "Nunca", points: 0 },
+            { label: "A veces", points: 0.3 },
+            { label: "Casi siempre", points: 0.7 },
+            { label: "Siempre", points: 1 }
+        ]
+    },
+    {
+        question: "10. ¿Sientes la necesidad de responder mensajes al instante aunque estés ocupado o descansando?",
+        image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=600&q=80",
+        tip: "Responder de inmediato a todo genera urgencia artificial y fatiga mental.",
+        options: [
+            { label: "No, espero un momento adecuado", points: 0 },
+            { label: "A veces", points: 0.3 },
+            { label: "Frecuentemente", points: 0.7 },
+            { label: "Casi todo el tiempo", points: 1 }
         ]
     }
 ];
 
-const POINTS_PER_QUESTION = 10;
+const POINTS_PER_QUESTION = 5;
 const MAX_QUIZ_SCORE = questions.length * POINTS_PER_QUESTION;
 const QUESTION_TIME_SECONDS = 60;
 const SELFEVAL_TIME_SECONDS = 20;
-const MAX_SELFEVAL_SCORE = selfEvalQuestions.length * 3;
+const MAX_SELFEVAL_SCORE = 10;
 
 let userData = {
     nombre: "",
@@ -540,25 +562,25 @@ function syncUserDataFromInputs() {
     saveCurrentUser();
 }
 
-function closeDropdownMenu() {
-    const dropdown = document.getElementById("dropdown-menu");
-    if (dropdown) dropdown.classList.remove("open");
+function closeDropdownMenu(targetMenu = null) {
+    document.querySelectorAll(".dropdown-menu.open").forEach(m => {
+        if (!targetMenu || m !== targetMenu) {
+            m.classList.remove("open");
+        }
+    });
 }
 
-function toggleDotsMenu(event) {
+function toggleDotsMenu(event, clickedBtn = null) {
     if (event) {
         event.preventDefault();
         event.stopPropagation();
     }
-    const dropdown = document.getElementById("dropdown-menu");
+    const container = clickedBtn?.closest(".app-container") || document;
+    const dropdown = container.querySelector(".dropdown-menu") || document.getElementById("dropdown-menu");
+    closeDropdownMenu(dropdown);
     if (dropdown) {
         dropdown.classList.toggle("open");
     }
-}
-
-function handleTopSelfEval() {
-    syncUserDataFromInputs();
-    showView("selfeval-screen");
 }
 
 function selectMenuView(viewId) {
@@ -614,7 +636,9 @@ function showView(viewId) {
 function renderStudentsList() {
     const list = loadStudents();
     const container = document.getElementById("students-list-container");
-    document.getElementById("students-total-label").textContent = `Total registrados: ${list.length}`;
+    const totalLabel = document.getElementById("students-total-label");
+    if (totalLabel) totalLabel.textContent = `Total registrados: ${list.length}`;
+    if (!container) return;
     container.innerHTML = "";
 
     if (!list.length) {
@@ -665,7 +689,8 @@ function escapeHtml(str) {
 }
 
 function getSelfEvalTotalXp() {
-    return seAnswers.reduce((acc, val) => acc + (typeof val === "number" ? val : 0), 0);
+    const rawSum = seAnswers.reduce((acc, val) => acc + (typeof val === "number" ? val : 0), 0);
+    return Math.min(MAX_SELFEVAL_SCORE, Math.round(rawSum * 10) / 10);
 }
 
 function startSelfEvalTimer() {
@@ -835,18 +860,26 @@ function calculateSelfEval() {
     const total = getSelfEvalTotalXp();
     let level = "";
     let desc = "";
+    let psychAdvice = "";
+    let thesisRef = "";
 
-    if (total <= 6) {
+    if (total <= 3.5) {
         level = `Dependencia Baja (${total}/${MAX_SELFEVAL_SCORE} pts)`;
         desc = "Excelente equilibrio digital: mantienes control sobre tu tiempo, descanso y vínculos presenciales. Sigue practicando pausas saludables.";
+        psychAdvice = "Consejo psicológico: Mantén tu autoconciencia emocional y evita usar las pantallas como vía principal para calmar el aburrimiento o el estrés; conserva espacios de diálogo cara a cara y descanso sin estímulos.";
+        thesisRef = "Referencia UNAN-Managua: Influencia de las redes sociales en la construcción de la personalidad (https://repositorio.unan.edu.ni/id/eprint/11339/).";
         soundWinner();
-    } else if (total <= 15) {
+    } else if (total <= 7) {
         level = `Dependencia Moderada (${total}/${MAX_SELFEVAL_SCORE} pts)`;
         desc = "Se observan señales moderadas de apego al móvil o uso nocturno. Intenta apagar pantallas 60 minutos antes de dormir y silenciar alertas en clase o estudio.";
+        psychAdvice = "Consejo psicológico: Observa qué emoción aparece antes de revisar el móvil (ansiedad, presión social, comparación o cansancio) y reemplaza ese impulso automático con una pausa breve, respiración lenta o actividad presencial.";
+        thesisRef = "Referencia UNAN-Managua: Impacto psicosocial del uso adictivo de las redes sociales en estudiantes jóvenes de tercer año de Trabajo Social, FAREM-Estelí (https://repositorio.unan.edu.ni/id/eprint/1759/).";
         soundTick(true);
     } else {
         level = `Dependencia Alta (${total}/${MAX_SELFEVAL_SCORE} pts)`;
         desc = "Existe una dependencia marcada al teléfono móvil que puede afectar sueño, ánimo o concentración. Se recomienda higiene del sueño estricta, rutinas sin pantalla y consejería.";
+        psychAdvice = "Consejo psicológico: Si notas irritabilidad, angustia al desconectarte o descuido de tu sueño y vínculos, apóyate en tu red cercana y busca orientación psicológica; establecer límites graduales y pedir ayuda es parte del autocuidado.";
+        thesisRef = "Referencia UNAN-Managua: Impacto de las redes sociales en la salud de los usuarios del parque Wifi de Yalagüina, FAREM-Estelí (https://repositorio.unan.edu.ni/id/eprint/9477/).";
         soundLoser();
     }
 
@@ -858,10 +891,14 @@ function calculateSelfEval() {
     const titleEl = document.getElementById("se-level-title");
     const scoreEl = document.getElementById("se-level-score");
     const descEl = document.getElementById("se-level-desc");
+    const adviceEl = document.getElementById("se-psych-advice");
+    const refEl = document.getElementById("se-thesis-ref");
 
     if (titleEl) titleEl.textContent = level;
     if (scoreEl) scoreEl.textContent = `Puntaje acumulado en el reto: ${total} de ${MAX_SELFEVAL_SCORE} puntos`;
     if (descEl) descEl.textContent = desc;
+    if (adviceEl) adviceEl.textContent = psychAdvice;
+    if (refEl) refEl.textContent = thesisRef;
 }
 
 function restartSelfEval() {
@@ -877,13 +914,20 @@ function restartSelfEval() {
 function renderEthicsQuestion() {
     ethLocked = false;
     const q = ethicsQuestions[ethIdx];
-    document.getElementById("eth-counter").textContent = `Ética ${ethIdx + 1}/${ethicsQuestions.length}`;
-    document.getElementById("eth-score").textContent = `Puntaje Ética: ${ethScore}/50`;
-    document.getElementById("eth-question").textContent = q.question;
-    document.getElementById("eth-feedback").textContent = "";
-    document.getElementById("btn-eth-next").classList.add("hidden");
-
+    const counterEl = document.getElementById("eth-counter");
+    const scoreEl = document.getElementById("eth-score");
+    const qEl = document.getElementById("eth-question");
+    const fbEl = document.getElementById("eth-feedback");
+    const nextBtn = document.getElementById("btn-eth-next");
     const optBox = document.getElementById("eth-options");
+
+    if (counterEl) counterEl.textContent = `Ética ${ethIdx + 1}/${ethicsQuestions.length}`;
+    if (scoreEl) scoreEl.textContent = `Puntaje Ética: ${ethScore}/50`;
+    if (qEl) qEl.textContent = q.question;
+    if (fbEl) fbEl.textContent = "";
+    if (nextBtn) nextBtn.classList.add("hidden");
+    if (!optBox) return;
+
     optBox.innerHTML = "";
     q.options.forEach((opt, i) => {
         const btn = document.createElement("button");
@@ -899,34 +943,41 @@ function handleEthicsAnswer(selectedIdx, btnClicked) {
     if (ethLocked) return;
     ethLocked = true;
     const q = ethicsQuestions[ethIdx];
-    const buttons = document.getElementById("eth-options").querySelectorAll(".btn");
+    const buttons = document.getElementById("eth-options")?.querySelectorAll(".btn") || [];
     const fb = document.getElementById("eth-feedback");
 
-    buttons.forEach(b => b.disabled = true);
+    buttons.forEach(b => { b.disabled = true; });
 
     if (selectedIdx === q.answer) {
         btnClicked.classList.add("correct");
         soundCorrect();
         ethScore += 10;
-        fb.style.color = "var(--success)";
-        fb.textContent = q.explanation;
+        if (fb) {
+            fb.style.color = "var(--success)";
+            fb.textContent = q.explanation;
+        }
     } else {
         btnClicked.classList.add("incorrect");
-        buttons[q.answer].classList.add("correct");
+        if (buttons[q.answer]) buttons[q.answer].classList.add("correct");
         soundWrong();
-        fb.style.color = "var(--danger)";
-        fb.textContent = "Incorrecto (0 pts). La respuesta correcta quedó marcada en verde.";
+        if (fb) {
+            fb.style.color = "var(--danger)";
+            fb.textContent = "Incorrecto (0 pts). La respuesta correcta quedó marcada en verde.";
+        }
     }
 
     userData.puntajeEtica = `${ethScore}/50 pts`;
     saveCurrentUser();
-    document.getElementById("eth-score").textContent = `Puntaje Ética: ${ethScore}/50`;
+    const scoreEl = document.getElementById("eth-score");
+    if (scoreEl) scoreEl.textContent = `Puntaje Ética: ${ethScore}/50`;
 
     const nextBtn = document.getElementById("btn-eth-next");
-    nextBtn.textContent = ethIdx < ethicsQuestions.length - 1
-        ? "Siguiente Pregunta de Ética ➔"
-        : "Guardar Puntaje de Ética ✔";
-    nextBtn.classList.remove("hidden");
+    if (nextBtn) {
+        nextBtn.textContent = ethIdx < ethicsQuestions.length - 1
+            ? "Siguiente Pregunta de Ética ➔"
+            : "Guardar Puntaje de Ética ✔";
+        nextBtn.classList.remove("hidden");
+    }
 }
 
 function handleEthicsNext() {
@@ -956,6 +1007,7 @@ function startQuizFlow() {
 
 function updateScoreUI(delta) {
     const el = document.getElementById("score-display");
+    if (!el) return;
     el.textContent = `Puntaje: ${score}/${MAX_QUIZ_SCORE}`;
     el.classList.remove("score-plus", "score-minus");
     if (delta > 0) el.classList.add("score-plus");
@@ -969,18 +1021,26 @@ function loadQuestion() {
     timeLeft = QUESTION_TIME_SECONDS;
 
     const q = questions[currentIdx];
-    document.getElementById("q-counter").textContent = `Pregunta ${currentIdx + 1}/${questions.length}`;
-    document.getElementById("question-img").src = q.image;
-    document.getElementById("question-text").textContent = q.question;
-    document.getElementById("feedback-box").textContent = "";
-
+    const counterEl = document.getElementById("q-counter");
+    const imgEl = document.getElementById("question-img");
+    const qTextEl = document.getElementById("question-text");
+    const fbEl = document.getElementById("feedback-box");
     const nextBtn = document.getElementById("btn-next-question");
-    nextBtn.classList.add("hidden");
-    nextBtn.textContent = currentIdx < questions.length - 1
-        ? "Siguiente Pregunta ➔"
-        : "Ver Resultados Finales ➔";
-
     const optionsDiv = document.getElementById("options-container");
+
+    if (counterEl) counterEl.textContent = `Pregunta ${currentIdx + 1}/${questions.length}`;
+    if (imgEl) imgEl.src = q.image;
+    if (qTextEl) qTextEl.textContent = q.question;
+    if (fbEl) fbEl.textContent = "";
+
+    if (nextBtn) {
+        nextBtn.classList.add("hidden");
+        nextBtn.textContent = currentIdx < questions.length - 1
+            ? "Siguiente Pregunta ➔"
+            : "Ver Resultados Finales ➔";
+    }
+
+    if (!optionsDiv) return;
     optionsDiv.innerHTML = "";
     q.options.forEach((opt, index) => {
         const btn = document.createElement("button");
@@ -997,9 +1057,11 @@ function loadQuestion() {
 function startTimer() {
     const timerText = document.getElementById("timer-text");
     const timerBar = document.getElementById("timer-bar");
-    timerText.textContent = `⏱️ ${timeLeft}s`;
-    timerBar.style.width = "100%";
-    timerBar.style.backgroundColor = "#0f766e";
+    if (timerText) timerText.textContent = `⏱️ ${timeLeft}s`;
+    if (timerBar) {
+        timerBar.style.width = "100%";
+        timerBar.style.backgroundColor = "#0f766e";
+    }
 
     timerInterval = setInterval(() => {
         if (locked) {
@@ -1007,15 +1069,16 @@ function startTimer() {
             return;
         }
         timeLeft--;
-        timerText.textContent = `⏱️ ${timeLeft}s`;
-        timerBar.style.width = `${Math.max(0, (timeLeft / QUESTION_TIME_SECONDS) * 100)}%`;
+        if (timerText) timerText.textContent = `⏱️ ${Math.max(0, timeLeft)}s`;
+        if (timerBar) {
+            timerBar.style.width = `${Math.max(0, (timeLeft / QUESTION_TIME_SECONDS) * 100)}%`;
+            if (timeLeft <= 10) timerBar.style.backgroundColor = "var(--danger)";
+            else if (timeLeft <= 25) timerBar.style.backgroundColor = "var(--warning)";
+        }
 
         if (timeLeft > 0) {
             soundTick(timeLeft <= 10);
         }
-
-        if (timeLeft <= 10) timerBar.style.backgroundColor = "var(--danger)";
-        else if (timeLeft <= 25) timerBar.style.backgroundColor = "var(--warning)";
 
         if (timeLeft <= 0) {
             clearInterval(timerInterval);
@@ -1032,18 +1095,21 @@ function handleTimeout() {
     incorrectCount++;
     updateScoreUI(0);
 
-    document.getElementById("question-img").src = imgIncorrectFeedback;
+    const imgEl = document.getElementById("question-img");
+    if (imgEl) imgEl.src = imgIncorrectFeedback;
 
     const q = questions[currentIdx];
-    const buttons = document.getElementById("options-container").querySelectorAll(".btn");
-    buttons.forEach(b => b.disabled = true);
-    buttons[q.answer].classList.add("correct");
+    const buttons = document.getElementById("options-container")?.querySelectorAll(".btn") || [];
+    buttons.forEach(b => { b.disabled = true; });
+    if (buttons[q.answer]) buttons[q.answer].classList.add("correct");
 
     const fb = document.getElementById("feedback-box");
-    fb.style.color = "var(--danger)";
-    fb.textContent = `⏰ ¡Tiempo agotado! (0 pts). ${q.explanation}`;
+    if (fb) {
+        fb.style.color = "var(--danger)";
+        fb.textContent = `⏰ ¡Tiempo agotado! (0 pts). ${q.explanation}`;
+    }
 
-    document.getElementById("btn-next-question").classList.remove("hidden");
+    document.getElementById("btn-next-question")?.classList.remove("hidden");
 }
 
 function handleAnswer(selectedIndex, btnClicked) {
@@ -1052,9 +1118,9 @@ function handleAnswer(selectedIndex, btnClicked) {
     clearInterval(timerInterval);
 
     const q = questions[currentIdx];
-    const buttons = document.getElementById("options-container").querySelectorAll(".btn");
+    const buttons = document.getElementById("options-container")?.querySelectorAll(".btn") || [];
     const fb = document.getElementById("feedback-box");
-    buttons.forEach(b => b.disabled = true);
+    buttons.forEach(b => { b.disabled = true; });
 
     if (selectedIndex === q.answer) {
         btnClicked.classList.add("correct");
@@ -1063,22 +1129,28 @@ function handleAnswer(selectedIndex, btnClicked) {
         correctCount++;
         updateScoreUI(POINTS_PER_QUESTION);
 
-        document.getElementById("question-img").src = imgCorrectFeedback;
-        fb.style.color = "var(--success)";
-        fb.textContent = q.explanation;
+        const imgEl = document.getElementById("question-img");
+        if (imgEl) imgEl.src = imgCorrectFeedback;
+        if (fb) {
+            fb.style.color = "var(--success)";
+            fb.textContent = q.explanation;
+        }
     } else {
         btnClicked.classList.add("incorrect");
-        buttons[q.answer].classList.add("correct");
+        if (buttons[q.answer]) buttons[q.answer].classList.add("correct");
         soundWrong();
         incorrectCount++;
         updateScoreUI(0);
 
-        document.getElementById("question-img").src = imgIncorrectFeedback;
-        fb.style.color = "var(--danger)";
-        fb.textContent = "Incorrecto (0 pts). La respuesta correcta quedó marcada en verde.";
+        const imgEl = document.getElementById("question-img");
+        if (imgEl) imgEl.src = imgIncorrectFeedback;
+        if (fb) {
+            fb.style.color = "var(--danger)";
+            fb.textContent = "Incorrecto (0 pts). La respuesta correcta quedó marcada en verde.";
+        }
     }
 
-    document.getElementById("btn-next-question").classList.remove("hidden");
+    document.getElementById("btn-next-question")?.classList.remove("hidden");
 }
 
 function nextStep() {
@@ -1119,17 +1191,22 @@ function finalizeQuiz() {
 
 function sendDataToNetlify(record) {
     try {
-        document.getElementById("net-nombre").value = record.nombre;
-        document.getElementById("net-apellidos").value = record.apellidos;
-        document.getElementById("net-sexo").value = record.sexo;
-        document.getElementById("net-carrera").value = record.carrera;
-        document.getElementById("net-sede").value = record.sede;
-        document.getElementById("net-puntaje").value = record.puntaje;
-        document.getElementById("net-etica").value = record.etica;
-        document.getElementById("net-dependencia").value = record.dependencia;
-        document.getElementById("net-detalle").value = record.detalle;
+        const setVal = (id, val) => {
+            const el = document.getElementById(id);
+            if (el) el.value = val;
+        };
+        setVal("net-nombre", record.nombre);
+        setVal("net-apellidos", record.apellidos);
+        setVal("net-sexo", record.sexo);
+        setVal("net-carrera", record.carrera);
+        setVal("net-sede", record.sede);
+        setVal("net-puntaje", record.puntaje);
+        setVal("net-etica", record.etica);
+        setVal("net-dependencia", record.dependencia);
+        setVal("net-detalle", record.detalle);
 
         const formElement = document.querySelector('form[name="resultados-estudiantes"]');
+        if (!formElement) return;
         const formData = new FormData(formElement);
 
         fetch("/", {
@@ -1149,20 +1226,24 @@ function showResults() {
     const extraEl = document.getElementById("final-extra");
     const summaryEl = document.getElementById("final-summary");
 
-    scoreEl.textContent = `${score} / ${MAX_QUIZ_SCORE} Pts`;
-    detailsEl.textContent = `✅ Correctas: ${correctCount} | ❌ Incorrectas: ${incorrectCount}`;
-    extraEl.textContent = `Ética: ${userData.puntajeEtica || "No realizada"} • Móvil: ${userData.dependencia || "No evaluada"}`;
+    if (scoreEl) scoreEl.textContent = `${score} / ${MAX_QUIZ_SCORE} Pts`;
+    if (detailsEl) detailsEl.textContent = `✅ Correctas: ${correctCount} | ❌ Incorrectas: ${incorrectCount}`;
+    if (extraEl) extraEl.textContent = `Ética: ${userData.puntajeEtica || "No realizada"} • Móvil: ${userData.dependencia || "No evaluada"}`;
 
     if (score >= Math.ceil(MAX_QUIZ_SCORE * 0.7)) {
         soundWinner();
-        titleEl.textContent = `🏆 ¡Excelente, ${userData.nombre}!`;
-        titleEl.style.color = "var(--success)";
-        summaryEl.textContent = "¡Dominas los protocolos de enfermería, ética y salud mental digital!";
+        if (titleEl) {
+            titleEl.textContent = `🏆 ¡Excelente, ${userData.nombre}!`;
+            titleEl.style.color = "var(--success)";
+        }
+        if (summaryEl) summaryEl.textContent = "¡Dominas los protocolos de enfermería, ética y salud mental digital!";
     } else {
         soundLoser();
-        titleEl.textContent = `📋 ¡Buen esfuerzo, ${userData.nombre}!`;
-        titleEl.style.color = "var(--danger)";
-        summaryEl.textContent = "Revisa la consejería, la ética profesional y la bibliografía para reforzar.";
+        if (titleEl) {
+            titleEl.textContent = `📋 ¡Buen esfuerzo, ${userData.nombre}!`;
+            titleEl.style.color = "var(--danger)";
+        }
+        if (summaryEl) summaryEl.textContent = "Revisa la consejería, la ética profesional y la bibliografía para reforzar.";
     }
 }
 
@@ -1220,6 +1301,36 @@ function buildCsvContent() {
     return "\uFEFF" + lines.join("\n");
 }
 
+async function shareCsvContent() {
+    const csvText = buildCsvContent();
+    const filename = "enfercomp_resultados.csv";
+    const statusEl = document.getElementById("csv-modal-status");
+
+    try {
+        const file = new File([csvText], filename, { type: "text/csv;charset=utf-8" });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            await navigator.share({
+                title: "Resultados EnferComp",
+                text: "Exportación de estudiantes que contestaron la evaluación.",
+                files: [file]
+            });
+            if (statusEl) statusEl.textContent = "✔ Archivo CSV compartido/guardado correctamente.";
+            return;
+        }
+        if (navigator.share) {
+            await navigator.share({
+                title: "Resultados EnferComp (CSV)",
+                text: csvText
+            });
+            if (statusEl) statusEl.textContent = "✔ Datos CSV compartidos correctamente.";
+            return;
+        }
+    } catch (err) {
+        if (err && err.name === "AbortError") return;
+    }
+    copyCsvText();
+}
+
 function exportCsvToMobile() {
     syncUserDataFromInputs();
     const csvText = buildCsvContent();
@@ -1237,14 +1348,25 @@ function exportCsvToMobile() {
         setTimeout(() => URL.revokeObjectURL(url), 1000);
     } catch {}
 
-    document.getElementById("csv-output-text").value = csvText;
-    document.getElementById("csv-modal-status").textContent =
-        "Archivo CSV generado. Si no aparece en descargas de tu móvil, copia el texto y pégalo en una nota o archivo .csv.";
-    document.getElementById("csv-modal").classList.add("open");
+    const shareBtn = document.getElementById("btn-share-csv");
+    if (shareBtn) {
+        shareBtn.classList.toggle("hidden", typeof navigator.share !== "function");
+    }
+
+    const outEl = document.getElementById("csv-output-text");
+    const statusEl = document.getElementById("csv-modal-status");
+    const modalEl = document.getElementById("csv-modal");
+
+    if (outEl) outEl.value = csvText;
+    if (statusEl) {
+        statusEl.textContent = "CSV listo: en PC se descarga el archivo; en móvil o APK puedes usar Compartir/Guardar o Copiar CSV.";
+    }
+    if (modalEl) modalEl.classList.add("open");
 }
 
 function copyCsvText() {
     const ta = document.getElementById("csv-output-text");
+    if (!ta) return;
     ta.select();
     ta.setSelectionRange(0, ta.value.length);
     try {
@@ -1256,7 +1378,8 @@ function copyCsvText() {
     } catch {
         try { document.execCommand("copy"); } catch {}
     }
-    document.getElementById("csv-modal-status").textContent = "✔ Contenido CSV copiado al portapapeles.";
+    const statusEl = document.getElementById("csv-modal-status");
+    if (statusEl) statusEl.textContent = "✔ Contenido CSV copiado al portapapeles.";
 }
 
 function closeCsvModal() {
@@ -1265,10 +1388,7 @@ function closeCsvModal() {
 }
 
 function bindEvents() {
-    document.getElementById("btn-top-selfeval")?.addEventListener("click", handleTopSelfEval);
     document.getElementById("btn-toggle-sound")?.addEventListener("click", toggleSound);
-    document.getElementById("btn-dots-menu")?.addEventListener("click", toggleDotsMenu);
-    document.getElementById("dropdown-menu")?.addEventListener("click", (e) => e.stopPropagation());
     document.getElementById("menu-export-csv")?.addEventListener("click", handleMenuExportCsv);
 
     document.querySelectorAll("#dropdown-menu .dropdown-item[data-view]").forEach(btn => {
@@ -1288,6 +1408,7 @@ function bindEvents() {
     document.getElementById("btn-next-question")?.addEventListener("click", nextStep);
     document.getElementById("btn-export-results")?.addEventListener("click", exportCsvToMobile);
     document.getElementById("btn-view-list-end")?.addEventListener("click", () => showView("students-screen"));
+    document.getElementById("btn-share-csv")?.addEventListener("click", shareCsvContent);
     document.getElementById("btn-copy-csv")?.addEventListener("click", copyCsvText);
     document.getElementById("btn-close-csv-modal")?.addEventListener("click", closeCsvModal);
 
@@ -1296,10 +1417,16 @@ function bindEvents() {
     });
 
     document.addEventListener("click", (e) => {
-        const dropdown = document.getElementById("dropdown-menu");
-        const dotsBtn = document.getElementById("btn-dots-menu");
-        if (dropdown && !dropdown.contains(e.target) && e.target !== dotsBtn) {
-            dropdown.classList.remove("open");
+        const dotsBtn = e.target.closest(".dots-btn");
+        const clickedMenu = e.target.closest(".dropdown-menu");
+
+        if (dotsBtn) {
+            toggleDotsMenu(e, dotsBtn);
+            return;
+        }
+
+        if (!clickedMenu) {
+            closeDropdownMenu();
         }
     });
 

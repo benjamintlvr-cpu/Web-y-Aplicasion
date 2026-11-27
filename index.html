@@ -10,9 +10,7 @@
 
 <div class="app-container">
     <div class="topbar">
-        <button type="button" class="top-left-btn" id="btn-top-selfeval">
-            📱 Autoevaluación Móvil
-        </button>
+        <span class="topbar-spacer"></span>
         <div class="topbar-right">
             <button type="button" class="top-left-btn" id="btn-toggle-sound" aria-pressed="true">
                 🔊 Audio ON
@@ -30,12 +28,12 @@
             <button type="button" class="dropdown-item" data-view="bibliography-screen">📚 Referencias Bibliográficas</button>
             <button type="button" class="dropdown-item" data-view="authors-screen">👥 Autores y Docente Tutor</button>
             <button type="button" class="dropdown-item" data-view="students-screen">📋 Lista de Contestados (<span id="menu-count">0</span>)</button>
-            <button type="button" class="dropdown-item" id="menu-export-csv">⬇️ Exportar Datos CSV (Móvil)</button>
+            <button type="button" class="dropdown-item" id="menu-export-csv">⬇️ Exportar Datos CSV (PC / Móvil)</button>
         </div>
     </div>
 
     <div class="header">
-        <div class="badge-app">EnferComp • Sesión 45 Minutos</div>
+        <div class="badge-app">EnferComp</div>
         <h1>Redes Sociales e Impacto en la Salud</h1>
     </div>
 
@@ -83,12 +81,26 @@
             </select>
         </div>
         <div class="form-group">
-            <label for="input-sede">Sede:</label>
+            <label for="input-sede">Sede / Departamento:</label>
             <select id="input-sede" class="form-control">
                 <option value="Condega">Condega</option>
                 <option value="Estelí">Estelí</option>
                 <option value="Matagalpa">Matagalpa</option>
+                <option value="Boaco">Boaco</option>
+                <option value="Carazo">Carazo</option>
+                <option value="Chinandega">Chinandega</option>
+                <option value="Chontales">Chontales</option>
+                <option value="Granada">Granada</option>
+                <option value="Jinotega">Jinotega</option>
+                <option value="León">León</option>
+                <option value="Madriz">Madriz</option>
                 <option value="Managua">Managua</option>
+                <option value="Masaya">Masaya</option>
+                <option value="Nueva Segovia">Nueva Segovia</option>
+                <option value="Río San Juan">Río San Juan</option>
+                <option value="Rivas">Rivas</option>
+                <option value="RACCN (Costa Caribe Norte)">RACCN (Costa Caribe Norte)</option>
+                <option value="RACCS (Costa Caribe Sur)">RACCS (Costa Caribe Sur)</option>
             </select>
         </div>
 
@@ -98,6 +110,9 @@
         <button type="button" class="btn btn-secondary" id="btn-toggle-credits">👥 Ver Equipo, Tutores y Referencias</button>
 
         <div id="credits-panel" class="info-card hidden">
+            <div class="team-photo-frame">
+                <img src="https://i.ibb.co/GQ9B3cs2/grupo-de-enfermeria-condega.jpg" alt="Grupo de Enfermería Condega - Equipo y Tutores">
+            </div>
             <h3>Docente Tutor:</h3>
             <p>Lic. Marvin Talavera</p>
             <h3>Estudiantes Autores:</h3>
@@ -157,6 +172,8 @@
                 <p id="se-level-title" class="se-level-title"></p>
                 <p id="se-level-score" class="final-extra"></p>
                 <p id="se-level-desc" class="se-level-desc"></p>
+                <p id="se-psych-advice" class="se-level-desc"></p>
+                <p id="se-thesis-ref" class="final-extra"></p>
             </div>
         </div>
 
@@ -200,6 +217,11 @@
             <h2>Consejería y Cuidados Integrados</h2>
         </div>
         <div class="info-card">
+            <h3>Consejería Psicológica según Nivel de Dependencia al Móvil</h3>
+            <p><strong>Dependencia Baja (0–6 pts):</strong> Mantén tu autorregulación y espacios presenciales; evita recurrir a las pantallas como única vía para regular el aburrimiento o el estrés cotidiano.</p>
+            <p><strong>Dependencia Moderada (7–15 pts):</strong> Identifica qué emoción precede al impulso de revisar el teléfono (ansiedad, presión social, comparación o cansancio) y sustitúyelo por pausas conscientes, respiración lenta y desconexión nocturna 60 minutos antes de dormir.</p>
+            <p><strong>Dependencia Alta (16–24 pts):</strong> Si percibes irritabilidad al desconectarte, afectación del sueño o descuido de tus relaciones y estudios, apóyate en tu entorno familiar y solicita orientación psicológica para establecer límites graduales y saludables.</p>
+
             <h3>Entrevista Clínica sin Juicios</h3>
             <p>Escuchar activamente cómo el paciente organiza su tiempo digital permite identificar aislamiento social, estrés académico o familiar sin generar culpa ni rechazo.</p>
 
@@ -234,7 +256,7 @@
             <ul>
                 <li>Ramos Suazo, K. F., &amp; Canales González, M. A. (2017). <em>Impacto de las redes sociales en la salud de los usuarios que usan el parque Wifi del Municipio de Yalagüina en el año 2017</em> [Tesis de grado, UNAN-Managua, FAREM-Estelí]. Repositorio Institucional UNAN-Managua. https://repositorio.unan.edu.ni/id/eprint/9477/</li>
                 <li>Méndez Paguaga, G. V., Pérez Falcón, M. Y., &amp; Castillo Quintero, J. A. (2016). <em>Impacto psicosocial del uso adictivo de las redes sociales en estudiantes jóvenes de tercer año de la carrera Trabajo Social de FAREM-Estelí, en el segundo semestre del año 2015</em> [Seminario de graduación, UNAN-Managua, FAREM-Estelí]. Repositorio Institucional UNAN-Managua. https://repositorio.unan.edu.ni/id/eprint/1759/</li>
-                <li>Universidad Nacional Autónoma de Nicaragua, Managua [UNAN-Managua, FAREM-Estelí]. <em>Influencia de las redes sociales en la construcción de la personalidad</em>. Repositorio Institucional UNAN-Managua. https://repositorio.unan.edu.ni/id/eprint/11339/</li>
+                <li>Universidad Nacional Autónoma de Nicaragua, Managua [UNAN-Managua, FAREM-Estelí]. (2019). <em>Influencia de las redes sociales en la construcción de la personalidad</em>. Repositorio Institucional UNAN-Managua. https://repositorio.unan.edu.ni/id/eprint/11339/</li>
                 <li>Universidad Nacional Autónoma de Nicaragua, Managua [UNAN-Managua, Facultad de Ciencias Médicas]. <em>Ansiedad y depresión en estudiantes de primer año de medicina de la Facultad de Ciencias Médicas de la Universidad Nacional Autónoma de Nicaragua, UNAN Managua, en el I semestre del año 2022</em>. Repositorio Institucional UNAN-Managua. https://repositorio.unan.edu.ni/id/eprint/19406/</li>
             </ul>
         </div>
@@ -247,6 +269,9 @@
             <h2>Autores y Docente Tutor</h2>
         </div>
         <div class="info-card">
+            <div class="team-photo-frame">
+                <img src="https://i.ibb.co/GQ9B3cs2/grupo-de-enfermeria-condega.jpg" alt="Grupo de Enfermería Condega - Equipo y Tutores">
+            </div>
             <h3>Docente Tutor:</h3>
             <p>Lic. Marvin Talavera</p>
             <h3>Estudiantes Autores:</h3>
@@ -283,7 +308,7 @@
         <div class="stats-bar">
             <span id="q-counter">Pregunta 1/20</span>
             <span id="timer-text">⏱️ 60s</span>
-            <span id="score-display" class="score-pill">Puntaje: 0/200</span>
+            <span id="score-display" class="score-pill">Puntaje: 0/100</span>
         </div>
 
         <div class="timer-bar-bg">
@@ -312,7 +337,7 @@
         <p class="save-confirmation">
             ✔ Datos guardados en el dispositivo y registrados en la lista de estudiantes.
         </p>
-        <button type="button" class="btn btn-primary" id="btn-export-results">⬇️ Exportar Datos CSV al Móvil</button>
+        <button type="button" class="btn btn-primary" id="btn-export-results">⬇️ Exportar Datos CSV (PC / Móvil)</button>
         <button type="button" class="btn btn-secondary" id="btn-view-list-end">📋 Ver Lista de Estudiantes Contestados</button>
     </section>
 </div>
@@ -321,10 +346,11 @@
     <div class="modal-card">
         <h3 class="modal-title">Exportación CSV Lista</h3>
         <p class="modal-status" id="csv-modal-status">
-            Se intentó descargar el archivo CSV. Si tu móvil bloquea descargas directas, copia este texto o guárdalo.
+            CSV listo: en PC se descarga el archivo; en móvil o APK puedes usar Compartir/Guardar o Copiar CSV.
         </p>
         <textarea id="csv-output-text" class="csv-textarea" readonly></textarea>
         <div class="modal-actions">
+            <button type="button" class="btn btn-secondary btn-modal hidden" id="btn-share-csv">📤 Compartir / Guardar</button>
             <button type="button" class="btn btn-primary btn-modal" id="btn-copy-csv">📋 Copiar CSV</button>
             <button type="button" class="btn btn-secondary btn-modal" id="btn-close-csv-modal">Cerrar</button>
         </div>

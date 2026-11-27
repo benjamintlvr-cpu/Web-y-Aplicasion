@@ -4,6 +4,7 @@
     --surface-soft: #e2e8f0;
     --surface-accent: #e0f2fe;
     --border-color: #27F568;
+    --border-verde-fuerte: #15803d;
     --primary: #0f766e;
     --primary-hover: #0d9488;
     --primary-soft: #e6f4f1;
@@ -38,10 +39,14 @@ body {
     background-color: var(--card-bg);
     width: 100%;
     max-width: 460px;
-    border-radius: 22px;
+    border-radius: 34px 14px 34px 14px;
     padding: 20px;
-    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
-    border: 1px solid var(--border-color);
+    border: 3px solid var(--border-color);
+    outline: 2px dashed var(--border-verde-fuerte);
+    outline-offset: -7px;
+    box-shadow:
+        0 0 0 2px rgba(39, 245, 104, 0.25),
+        0 12px 28px rgba(15, 23, 42, 0.14);
     position: relative;
 }
 
@@ -54,6 +59,10 @@ body {
     position: relative;
 }
 
+.topbar-spacer {
+    flex: 1;
+}
+
 .topbar-right {
     display: inline-flex;
     align-items: center;
@@ -63,8 +72,8 @@ body {
 .top-left-btn {
     background: var(--surface-soft);
     color: var(--text);
-    border: 1px solid var(--border-color);
-    border-radius: 10px;
+    border: 2px solid var(--border-color);
+    border-radius: 14px 6px 14px 6px;
     padding: 7px 11px;
     font-size: 12px;
     font-weight: 700;
@@ -76,15 +85,15 @@ body {
 
 .top-left-btn:hover {
     background: var(--primary-soft);
-    border-color: var(--primary);
+    border-color: var(--border-verde-fuerte);
     color: var(--primary);
 }
 
 .dots-btn {
     background: var(--surface-soft);
     color: var(--text);
-    border: 1px solid var(--border-color);
-    border-radius: 10px;
+    border: 2px solid var(--border-color);
+    border-radius: 14px 6px 14px 6px;
     width: 36px;
     height: 34px;
     font-size: 18px;
@@ -98,7 +107,7 @@ body {
 
 .dots-btn:hover {
     background: var(--primary-soft);
-    border-color: var(--primary);
+    border-color: var(--border-verde-fuerte);
 }
 
 .dropdown-menu {
@@ -107,8 +116,8 @@ body {
     right: 0;
     width: 245px;
     background: var(--card-bg);
-    border: 1px solid var(--border-color);
-    border-radius: 14px;
+    border: 2px solid var(--border-color);
+    border-radius: 18px 8px 18px 8px;
     box-shadow: 0 12px 24px rgba(15, 23, 42, 0.14);
     padding: 6px;
     z-index: 50;
@@ -152,7 +161,7 @@ body {
     padding: 4px 12px;
     border-radius: 999px;
     margin-bottom: 6px;
-    border: 1px solid #bae6fd;
+    border: 2px solid var(--border-color);
 }
 
 h1,
@@ -171,13 +180,13 @@ h1,
     width: 100%;
     height: 150px;
     background-color: var(--surface-soft);
-    border-radius: 14px;
+    border-radius: 18px 8px 18px 8px;
     overflow: hidden;
     margin: 12px 0;
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 1px solid var(--border-color);
+    border: 2px solid var(--border-color);
 }
 
 .image-frame img {
@@ -191,19 +200,38 @@ h1,
     width: 100%;
     height: 135px;
     background-color: var(--surface-soft);
-    border-radius: 14px;
+    border-radius: 18px 8px 18px 8px;
     margin: 10px 0 6px 0;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 8px;
-    border: 1px solid var(--border-color);
+    border: 2px solid var(--border-color);
 }
 
 .logo-frame img {
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
+}
+
+.team-photo-frame {
+    width: 100%;
+    height: 170px;
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 18px 8px 18px 8px;
+    overflow: hidden;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.team-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .register-title {
@@ -221,9 +249,9 @@ h1,
     gap: 6px;
     flex-wrap: wrap;
     background: var(--surface-soft);
-    border: 1px solid var(--border-color);
+    border: 2px solid var(--border-color);
     padding: 10px 14px;
-    border-radius: 12px;
+    border-radius: 16px 8px 16px 8px;
     font-size: 13px;
     font-weight: 700;
     margin-bottom: 10px;
@@ -314,9 +342,9 @@ h1,
 .btn {
     background-color: var(--surface-soft);
     color: var(--text);
-    border: 1px solid var(--border-color);
+    border: 2px solid var(--border-color);
     padding: 11px 14px;
-    border-radius: 12px;
+    border-radius: 16px 8px 16px 8px;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
@@ -326,7 +354,7 @@ h1,
 
 .btn:hover:not(:disabled) {
     background-color: var(--primary-soft);
-    border-color: var(--primary);
+    border-color: var(--border-verde-fuerte);
 }
 
 .btn.selected-option {
@@ -354,7 +382,7 @@ h1,
 
 .btn-primary {
     background-color: var(--primary);
-    border-color: var(--primary);
+    border-color: var(--border-color);
     color: #ffffff;
     text-align: center;
     width: 100%;
@@ -365,12 +393,12 @@ h1,
 
 .btn-primary:hover {
     background-color: var(--primary-hover);
-    border-color: var(--primary-hover);
+    border-color: var(--border-verde-fuerte);
 }
 
 .btn-secondary {
     background-color: transparent;
-    border: 1px solid var(--border-color);
+    border: 2px solid var(--border-color);
     color: var(--text-muted);
     text-align: center;
     width: 100%;
@@ -381,13 +409,14 @@ h1,
 .btn-secondary:hover {
     background-color: var(--surface-soft);
     color: var(--text);
+    border-color: var(--border-verde-fuerte);
 }
 
 .btn-danger-sm {
     background-color: #fee2e2;
-    border: 1px solid #fca5a5;
+    border: 2px solid #fca5a5;
     color: #991b1b;
-    border-radius: 8px;
+    border-radius: 10px 5px 10px 5px;
     padding: 5px 9px;
     font-size: 11px;
     font-weight: 700;
@@ -411,15 +440,15 @@ h1,
     width: 100%;
     padding: 10px 12px;
     background: var(--surface-soft);
-    border: 1px solid var(--border-color);
+    border: 2px solid var(--border-color);
     color: var(--text);
-    border-radius: 10px;
+    border-radius: 14px 6px 14px 6px;
     font-size: 14px;
 }
 
 .form-control:focus {
-    outline: 2px solid rgba(15, 118, 110, 0.25);
-    border-color: var(--primary);
+    outline: 3px solid rgba(39, 245, 104, 0.35);
+    border-color: var(--border-verde-fuerte);
 }
 
 .form-control option {
@@ -438,13 +467,13 @@ h1,
 .info-card {
     background: var(--surface-soft);
     padding: 14px;
-    border-radius: 12px;
+    border-radius: 18px 8px 18px 8px;
     margin-top: 10px;
     font-size: 13px;
     line-height: 1.55;
     color: var(--text);
     text-align: left;
-    border: 1px solid var(--border-color);
+    border: 2px solid var(--border-color);
 }
 
 .info-card h3 {
@@ -472,9 +501,9 @@ h1,
 .result-box {
     background: var(--surface-soft);
     padding: 16px;
-    border-radius: 14px;
+    border-radius: 18px 8px 18px 8px;
     margin: 10px 0;
-    border: 1px solid var(--border-color);
+    border: 2px solid var(--border-color);
 }
 
 .result-box--spaced {
@@ -516,8 +545,8 @@ h1,
 
 .student-item {
     background: var(--card-bg);
-    border: 1px solid var(--border-color);
-    border-radius: 10px;
+    border: 2px solid var(--border-color);
+    border-radius: 14px 6px 14px 6px;
     padding: 10px;
     font-size: 12px;
     display: flex;
@@ -598,8 +627,8 @@ h1,
 
 .modal-card {
     background: var(--card-bg);
-    border: 1px solid var(--border-color);
-    border-radius: 16px;
+    border: 3px solid var(--border-color);
+    border-radius: 24px 10px 24px 10px;
     padding: 18px;
     width: 100%;
     max-width: 440px;
@@ -638,8 +667,8 @@ h1,
     height: 150px;
     margin-top: 10px;
     padding: 10px;
-    border-radius: 10px;
-    border: 1px solid var(--border-color);
+    border-radius: 14px 6px 14px 6px;
+    border: 2px solid var(--border-color);
     background: var(--surface-soft);
     color: var(--text);
     font-size: 11px;
